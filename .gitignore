@@ -1,0 +1,33 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+dist-ssr/
+release/
+.buildtmp/
+
+# 日志
+*.log
+
+# 压缩包
+*.zip
+
+# 编辑器 / 系统
+.vscode/*
+!.vscode/extensions.json
+.idea
+.vs/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 本地运行环境与启动脚本（各人环境不同）
+Reciter-env/
+start-reciter.bat
+build-web.bat
+DEPLOY.md
+.install
